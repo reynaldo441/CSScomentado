@@ -1,0 +1,92 @@
+
+/* ===== CABECERA (la barra de arriba de la página) ===== */
+
+.cabecera {
+    /* Color de fondo marrón café para la barra */
+    background-color: #5D4037;
+    /* Espacio por dentro: 15px arriba y abajo, 0 a los lados */
+    padding: 15px 0;
+    /* La barra se queda pegada arriba cuando bajas por la página */
+    position: sticky;
+    /* Se pega justo al borde de arriba de la pantalla */
+    top: 0;
+    /* Hace que la barra quede por encima de otros elementos */
+    z-index: 100;
+}
+
+/* ===== CONTENEDOR (la caja que ordena el contenido de la barra) ===== */
+
+.cabecera__contenedor {
+    /* El ancho máximo de la caja es 1200px, para que no se estire demasiado */
+    max-width: 1200px;
+    /* Centra la caja en la pantalla (0 arriba y abajo, auto a los lados) */
+    margin: 0 auto;
+    /* Pone los elementos uno al lado del otro, en fila */
+    display: flex;
+    /* Separa los elementos: el logo a la izquierda y el menú a la derecha */
+    justify-content: space-between;
+    /* Alinea los elementos al centro en vertical */
+    align-items: center;
+    /* Deja 20px de espacio a los lados para que nada toque el borde */
+    padding: 0 20px;
+}
+
+/* ===== LOGO (el nombre o marca de la página) ===== */
+
+.cabecera__logo {
+    /* Color del texto: un crema muy claro */
+    color: #FFF8E1;
+    /* Tamaño de la letra (1.5 veces el tamaño normal) */
+    font-size: 1.5rem;
+    /* Quita la línea de abajo que tienen los enlaces por defecto */
+    text-decoration: none;
+    /* Letra en negrita (más gruesa) */
+    font-weight: bold;
+}
+
+.cabecera__logo i {
+    /* Deja 8px de espacio entre el ícono y el texto del logo */
+    margin-right: 8px;
+}
+
+/* ===== MENÚ DE NAVEGACIÓN (la lista de enlaces) ===== */
+
+.menu-navegacion__lista {
+    /* Quita los puntitos de la lista */
+    list-style: none;
+    /* Pone los enlaces uno al lado del otro, en fila */
+    display: flex;
+    /* Deja 20px de separación entre cada enlace */
+    gap: 20px;
+    /* Quita el espacio exterior que viene por defecto */
+    margin: 0;
+    /* Quita el espacio interior que viene por defecto */
+    padding: 0;
+}
+
+.menu-navegacion__enlace {
+    /* Color del texto: crema claro */
+    color: #FFF8E1;
+    /* Quita la línea de abajo de los enlaces */
+    text-decoration: none;
+    /* Tamaño de letra normal */
+    font-size: 1rem;
+    /* Espacio alrededor del texto: 5px arriba/abajo y 10px a los lados */
+    padding: 5px 10px;
+    /* Hace que el cambio de color sea suave y dure 0.3 segundos */
+    transition: color 0.3s ease;
+}
+
+.menu-navegacion__enlace:hover {
+    /* Cuando pasas el mouse encima, el texto cambia a color naranja claro */
+    color: #FFCC80;
+}
+
+/* ===== ENLACE ACTIVO (la página donde estás ahora) ===== */
+
+.menu-navegacion__enlace--activo {
+    /* Dibuja una línea naranja de 2px debajo del enlace */
+    border-bottom: 2px solid #FFCC80;
+    /* El texto también se ve en naranja claro para resaltar */
+    color: #FFCC80;
+}
